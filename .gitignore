@@ -1,0 +1,12 @@
+# Data cache (auto-downloaded by the notebook, with synthetic fallback)
+tinyshakespeare.txt
+
+# Execution artifacts
+executed_blt.ipynb
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

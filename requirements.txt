@@ -1,0 +1,16 @@
+# Pinned to the versions this notebook was developed and verified against.
+# The notebook prints installed versions and warns (not errors) on a minor mismatch,
+# so nearby versions should also work.
+#
+# torch: install the build that matches your CUDA (or the CPU build). The notebook
+# auto-detects GPU/CPU. Example CUDA build used here was 2.12.1+cu130; on CPU just
+# `pip install torch==2.12.1`. See https://pytorch.org for the right index URL.
+torch==2.12.1
+numpy==2.5.0
+matplotlib==3.11.0
+
+# Notebook execution / authoring (only needed to run or re-execute the .ipynb)
+jupyter-core==5.9.1
+nbconvert==7.17.1
+nbformat==5.10.4
+ipykernel==7.3.0
